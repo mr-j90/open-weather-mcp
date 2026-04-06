@@ -1,4 +1,5 @@
 # OpenWeather MCP Server
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/76e6446d-ab02-4a03-94bc-af9719883ca5" />
 
 An [MCP](https://modelcontextprotocol.io/) server that exposes OpenWeather API data as tools for AI assistants. Built with [FastMCP](https://gofastmcp.com/) and Python.
 
