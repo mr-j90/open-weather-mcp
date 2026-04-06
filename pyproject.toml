@@ -1,0 +1,33 @@
+[project]
+name = "open-weather-mcp"
+version = "0.1.0"
+description = "MCP server exposing OpenWeather API data as tools for AI assistants"
+readme = "README.md"
+authors = [
+    { name = "Jordan Taylor", email = "Jordantay9014@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp",
+    "httpx",
+    "python-dotenv",
+]
+
+[build-system]
+requires = ["uv_build>=0.10.9,<0.11.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "ruff",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+src = ["src"]
+line-length = 100
